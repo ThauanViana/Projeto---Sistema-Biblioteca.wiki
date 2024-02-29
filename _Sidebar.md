@@ -1,7 +1,6 @@
 ## Sistema Biblioteca
 
 * [Home](https://github.com/Astarum/placeholder/wiki)
-* [Descrição](https://github.com/Astarum/placeholder/wiki/Descri%C3%A7%C3%A3o)
 ---
 * [Entendendo o cenário de negócio](https://github.com/Astarum/placeholder/wiki/Entendendo-o-cenário-de-negócio)
 * [Lista de atividades de negócio](https://github.com/Astarum/Empresa/wiki/Lista-de-atividades-de-negócio)
