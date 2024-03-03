@@ -4,6 +4,11 @@
 ---
 * [Diagrama de Casos de Uso](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Casos-de-Uso)
 ---
-* [Especificação | CSU002 - Solicitar Cuidador](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU002--‐-Solicitar-Cuidador)
-* [Especificação | CSU003 - Realizar Pagamento ](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU003)
-* [Especificação | CSU007 - Analisar Solicitação](https://github.com/ThauanViana/Motiro/wiki/Especifica%C3%A7%C3%A3o-CSU007-%E2%80%90-Cuidador-analisa-a-solicita%C3%A7%C3%A3o-de-servi%C3%A7o)
+* [Especificação | CSU001 - Cadastrar Aluno](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU001-%E2%80%90-Cadastrar-Aluno)
+* [Especificação | CSU002 - Quitar dívida ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU002-%E2%80%90-Quitar-d%C3%ADvida)
+* [Especificação | CSU003 - Renovar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU003-%E2%80%90-Renovar)
+* [Especificação | CSU004 - Alugar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU004-%E2%80%90-Alugar)
+* [Especificação | CSU005 - Devolver](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU005-%E2%80%90--Devolver)
+* [Especificação | CSU006 - Consultar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU006-%E2%80%90-Consultar)
+* [Especificação | CSU007 - Cadastrar livro](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU007-%E2%80%90--Cadastrar-livro)
+* [Especificação | CSU008 - Autenticar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU008-%E2%80%90--Autenticar)
