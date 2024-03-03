@@ -2,7 +2,7 @@
 | -------- | ------- |
 | Atores | Aluno, Bibliotecário |
 | Sumário | O aluno solicita o empréstimo de um livro. |
-| Pré-condições | O ser humano em questão precisa estar cadastrado no sistema. |
+| Pré-condições | O aluno em questão precisa estar cadastrado no sistema. |
 | Pós-condições  | O aluno estará num empréstimo. |
 
 
