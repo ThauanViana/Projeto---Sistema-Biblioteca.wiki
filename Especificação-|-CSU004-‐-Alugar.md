@@ -20,3 +20,7 @@
 * 2.1 - Não há livros disponíveis.
 * * 2.1.1 - O sistema notifica o bibliotecário que o empréstimo não pode ser realizado e o motivo para tal.
 * * 2.1.2 - Fim do caso de uso.
+
+* 2.2 - O aluno está com empréstimo atrasado.
+* * 2.2.1 - O sistema notifica o bibliotecário que o empréstimo não pode ser realizado e o motivo para tal.
+* * 2.2.2 - Fim do caso de uso.
