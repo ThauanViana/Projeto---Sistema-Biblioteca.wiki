@@ -3,7 +3,7 @@
 | Atores | Bibliotecário, Aluno |
 | Sumário | O aluno consulta livros na biblioteca. |
 | Pré-condições | |
-| Pós-condições  | O aluno receberá informações sobre o livro que deseja. |
+| Pós-condições  | O aluno terá informações sobre o livro que deseja. |
 
 
 ---
