@@ -1,6 +1,6 @@
 |  | **CSU006 - Consultar** |
 | -------- | ------- |
-| Atores | Aluno, Bibliotecário |
+| Atores | Bibliotecário, Aluno |
 | Sumário | O aluno consulta livros na biblioteca. |
 | Pré-condições | |
 | Pós-condições  | O aluno receberá informações sobre o livro que deseja. |
