@@ -1,22 +1,20 @@
-|  | **CSU004 - Alugar** |
+|  | **CSU007 - Cadastrar Livro** |
 | -------- | ------- |
-| Atores | Aluno, Bibliotecário |
-| Sumário | O aluno solicita o empréstimo de um livro. |
-| Pré-condições | O aluno em questão precisa estar cadastrado no sistema. |
-| Pós-condições  | O aluno estará num empréstimo. |
+| Atores | Bibliotecário |
+| Sumário | Bibliotecário cadastra um livro na biblioteca. |
+| Pré-condições | Bibliotecário precisa ter um livro. |
+| Pós-condições  | O livro será cadastrado na biblioteca. |
 
 
 ---
-## CSU004 - Fluxo Principal
-* 1 - O bibliotecário solicita ao sistema o empréstimo de um livro à um aluno.
-* 2 - O sistema registra o empréstimo do livro ao aluno.
-* 3 - O sistema notifica o bibliotecário que o empréstimo foi realizado com sucesso.
-* 4 - O aluno recebe um comprovante de empréstimo do sistema por email.
-* 5 - Fim do caso de uso.
-
+## CSU007 - Fluxo Principal
+* 1 - O bibliotecário informa ao sistema as informações do livro a ser cadastrado.
+* 2 - O sistema cadastra o livro.
+* 3 - O sistema notifica o bibliotecário que o cadastro foi realizado com sucesso.
+* 4 - Fim do caso de uso.
 
 ---
-## CSU001 - Fluxo de exceção
-* 1.1 - O aluno já está cadastrado no sistema.
-* * 1.1.1 - O sistema notifica ao aluno que o mesmo já está cadastrado.
-* * 1.1.2 - Fim do caso de uso.
+## CSU007 - Fluxo de exceção
+* 2.1 - O livro já está cadastrado no sistema.
+* * 2.1.1 - O sistema notifica ao bibliotecário de que o livro já está cadastrado.
+* * 2.1.2 - Fim do caso de uso.
