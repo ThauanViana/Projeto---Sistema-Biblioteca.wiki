@@ -1,1 +1,14 @@
-(placeholder)
+# PROJETO - Sistema da Biblioteca da FEI
+## Descrição  
+- Realizar o modelo UML para o sistema de controle da biblioteca da FEI.
+- Disciplina: CC6522 - MODELAGEM DE SOFTWARE ORIENTADO A OBJETOS  
+- Prof. Dr. Ricardo Destro
+
+---
+
+Feito por:
+
+* Alisson Alexandre Botelho Barros RA: 22221009-8
+* Thauan de Moraes Viana RA: 22221035-3
+* João Pedro Macedo Lima RA: 22122101-3
+* 
