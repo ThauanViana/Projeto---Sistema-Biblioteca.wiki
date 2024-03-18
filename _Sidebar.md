@@ -12,3 +12,5 @@
 * [Especificação | CSU006 - Consultar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU006-%E2%80%90-Consultar)
 * [Especificação | CSU007 - Cadastrar livro](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU007-%E2%80%90--Cadastrar-livro)
 * [Especificação | CSU008 - Autenticar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU008-%E2%80%90--Autenticar)
+---
+* [Diagrama de Classes ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Classes)
