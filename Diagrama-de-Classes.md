@@ -1,3 +1,3 @@
 ## Diagrama de Classes do Sistema da Biblioteca
 
-![image](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/assets/97410682/a63b9efe-56b9-4c4b-aba7-e7a5073c25d8)
+![image](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/assets/97410682/4b545e82-9107-4160-aeb8-1eedbeab1455)
