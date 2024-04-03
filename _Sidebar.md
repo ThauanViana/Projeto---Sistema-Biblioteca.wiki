@@ -24,13 +24,13 @@
 * [Diagrama de Sequência | CSU007 - Cadastrar livro](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU007-%E2%80%90-Cadastrar-Livro)
 * [Diagrama de Sequência | CSU008 - Autenticar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU008-%E2%80%90-Autenticar)
 ---
-* [Diagrama de Estados | Classe Pessoa ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU004-%E2%80%90-Alugar)
-* [Diagrama de Estados | Classe Aluno ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU005-%E2%80%90-Devolver)
-* [Diagrama de Estados | Classe Bibliotecário ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU006-%E2%80%90-Consultar)
-* [Diagrama de Estados | Classe Empréstimo ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU007-%E2%80%90-Cadastrar-Livro)
-* [Diagrama de Estados | Classe Multa ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU008-%E2%80%90-Autenticar)
-* [Diagrama de Estados | Classe Livro_Copia ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU008-%E2%80%90-Autenticar)
-* [Diagrama de Estados | Classe Livro_Exemplar ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-CSU008-%E2%80%90-Autenticar)
+* [Diagrama de Estados | Classe Pessoa ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Pessoa)
+* [Diagrama de Estados | Classe Aluno ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Aluno)
+* [Diagrama de Estados | Classe Bibliotecário ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Bibliotec%C3%A1rio)
+* [Diagrama de Estados | Classe Empréstimo ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Empr%C3%A9stimo)
+* [Diagrama de Estados | Classe Multa ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Multa)
+* [Diagrama de Estados | Classe Livro_Copia ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Livro_Copia)
+* [Diagrama de Estados | Classe Livro_Exemplar ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Estados-%7C-Classe-Livro_Exemplar)
 
 
 
