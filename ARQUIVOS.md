@@ -14,3 +14,6 @@ placeholder
  
 - 27/03 [Geral (2).zip](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/files/14782727/Geral.2.zip)
 
+- 03/04 - DIAGRAMA DE ESTADOS
+[estados.zip](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/files/14859208/estados.zip)
+
