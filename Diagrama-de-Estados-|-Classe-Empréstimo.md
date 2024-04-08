@@ -4,5 +4,5 @@
 
 ## Devolução de empréstimo
 
-![image](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/assets/97410682/9a79a915-7371-4f52-8ee5-c0dc6d72e29c)
+![image](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/assets/97410682/a6e22e82-6c4e-4976-a106-6ac8736be613)
 
