@@ -35,7 +35,8 @@
 * [Diagrama de Atividades | Consulta de Livro ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Atividades-%7C-Consulta-de-Livros)
 * [Diagrama de Atividades | Devolução de Livro ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Atividades-%7C-Devolu%C3%A7%C3%A3o-de-Livro)
 * [Diagrama de Atividades | Empréstimo de Livro ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Atividades-%7C-Empr%C3%A9stimo-de-Livro)
-
+---
+* [Diagrama de Implantação ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 
 
 
